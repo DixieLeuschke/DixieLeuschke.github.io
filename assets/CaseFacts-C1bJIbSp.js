@@ -1,0 +1,1 @@
+import{_ as e}from"./usePageMeta-D7qhlI34.js";var t=e();function n({items:e}){return(0,t.jsx)(`dl`,{className:`case-facts`,"data-od-id":`case-facts`,children:e.map(e=>(0,t.jsxs)(`div`,{className:`case-fact`,children:[(0,t.jsx)(`dt`,{className:`meta`,children:e.label}),(0,t.jsx)(`dd`,{children:e.value})]},e.label))})}export{n as t};

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <rect width="32" height="32" fill="#1C1C1B"/>
+  <g transform="translate(16 16) scale(0.1) translate(-160 -160)">
+    <defs>
+      <mask id="favicon-cut">
+        <rect width="320" height="320" fill="white"/>
+        <path d="M42 248 L268 59" stroke="#000" stroke-width="25" fill="none"/>
+      </mask>
+    </defs>
+    <circle cx="160" cy="160" r="132" fill="none" stroke="#DEDDD6" stroke-opacity=".31" stroke-width="1.5"/>
+    <circle cx="160" cy="160" r="121" fill="none" stroke="#AD5142" stroke-opacity=".55" stroke-width="2" stroke-dasharray="415 345" transform="rotate(-32 160 160)"/>
+    <circle cx="160" cy="160" r="107" fill="none" stroke="#DEDDD6" stroke-width="12" stroke-dasharray="447 225" transform="rotate(-44 160 160)" mask="url(#favicon-cut)"/>
+    <circle cx="160" cy="166" r="67" fill="#AD5142" mask="url(#favicon-cut)"/>
+    <path d="M53 239 L260 68" stroke="#DEDDD6" stroke-width="2.2"/>
+    <circle cx="268" cy="62" r="3.1" fill="#AD5142"/>
+  </g>
+</svg>
